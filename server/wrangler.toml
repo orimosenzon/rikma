@@ -1,0 +1,13 @@
+# תיבת הרעיונות של "רקמה": Worker קטן ו-D1. פריסה: cd server && npx wrangler deploy
+name = "rikma-ideas"
+main = "worker.js"
+compatibility_date = "2026-09-01"
+workers_dev = true
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rikma-ideas"
+database_id = "5523b86e-a392-4adf-966e-d376a58d4e54"
