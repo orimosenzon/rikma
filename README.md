@@ -59,9 +59,9 @@ node tools/test_core.mjs 8      # game balance, about 6 minutes
 
 ## קרדיטים ורישיון
 
-הרעיון והכיוון: אורי מוסנזון. התכנות, הציור והמוזיקה: קלוד (Claude Code), לפי הנחיות של אורי. החומרים המצולמים והצמחים: [Poly Haven](https://polyhaven.com). גוף האדם, התנועות, הסוס והפרה: [Quaternius](https://quaternius.com). כולם CC0, [הפירוט כאן](tools/assets/README.md). המנוע הגרפי: [Three.js](https://threejs.org), ברישיון MIT.
+הרעיון והכיוון: עדי שרייבמן ואורי מוסנזון. התכנות, הציור והמוזיקה: קלוד (Claude Code), לפי ההנחיות שלהם. החומרים המצולמים והצמחים: [Poly Haven](https://polyhaven.com). גוף האדם, התנועות, הסוס והפרה: [Quaternius](https://quaternius.com). כולם CC0, [הפירוט כאן](tools/assets/README.md). המנוע הגרפי: [Three.js](https://threejs.org), ברישיון MIT.
 
-© 2026 אורי מוסנזון. קוד פתוח ברישיון GNU GPL גרסה 3 ומעלה (GPL-3.0-or-later). הטקסט המלא ב-[LICENSE](LICENSE).
+© 2026 עדי שרייבמן ואורי מוסנזון. קוד פתוח ברישיון GNU GPL גרסה 3 ומעלה (GPL-3.0-or-later). הטקסט המלא ב-[LICENSE](LICENSE).
 
 </div>
 
